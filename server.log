@@ -1,0 +1,282 @@
+✅ Alby routes mounted for development
+The Split Box is running on http://localhost:4000
+Webhook received: {
+  amount: 100,
+  boostagram: null,
+  comment: null,
+  created_at: '2025-07-12T15:22:55.879Z',
+  creation_date: 1752333776,
+  currency: 'BTC',
+  custom_records: {},
+  description_hash: '8e416e874c2d851db912f6d0e7ba0f861abcbbdc189867229c7fbf5a5f0bd241',
+  destination_alias: null,
+  destination_pubkey: null,
+  expires_at: '2025-07-13T15:22:56.000Z',
+  expiry: 86400,
+  fee: 0,
+  fiat_currency: 'USD',
+  fiat_in_cents: 12,
+  first_route_hint_alias: null,
+  first_route_hint_pubkey: null,
+  identifier: 'LkPwtdmJJPc9Cvmyg1QqUWe8',
+  keysend_message: null,
+  memo: null,
+  metadata: { comment: null },
+  payer_email: null,
+  payer_name: null,
+  payer_pubkey: null,
+  payment_hash: 'a3d8eb63fac304927230b96ded03c4459e63b7574e618f28043cf0d438380901',
+  payment_request: 'lnbc1u1p58ylwspp550vwkcl6cvzfyu3sh9k76q7ygk0x8d6hfesc72qy8ncdgwpcpyqshp53eqkap6v9kz3mwgj7mgw0ws0scdtew7urzvxwg5u07l45hct6fqscqzpgxqyz5vqsp5nz99k84zlvs5k7fzeqfa2wjc27h0fm5e59fgfehpa2yqpleepmwq9qxpqysgqextzqshrxx9nvrc4pamayxj9yx7xk536r8kt2ffyzsllfpyppx5h6g0rnq7mqupv4ee32anujupgp8sdrfckr8vd4rv60hrx90y3xkgqkk4dp2',
+  preimage: '9f3cca333074cf3581cbd6125369ad3dd4764553efcb840f6d6fc57bdff0eab5',
+  r_hash_str: 'a3d8eb63fac304927230b96ded03c4459e63b7574e618f28043cf0d438380901',
+  settled: true,
+  settled_at: '2025-07-12T15:23:10.000Z',
+  state: 'SETTLED',
+  type: 'incoming',
+  value: 100
+}
+Processing payment with preimage: 9f3cca333074cf3581cbd6125369ad3dd4764553efcb840f6d6fc57bdff0eab5
+Found stored payment: c07ee913-8693-499a-b0ff-d8f20e567c26
+Stored payment data: {
+  "id": "c07ee913-8693-499a-b0ff-d8f20e567c26",
+  "parentAddress": "lushnessprecious644398@getalby.com",
+  "invoice": "lnbc1u1p58ylwspp550vwkcl6cvzfyu3sh9k76q7ygk0x8d6hfesc72qy8ncdgwpcpyqshp53eqkap6v9kz3mwgj7mgw0ws0scdtew7urzvxwg5u07l45hct6fqscqzpgxqyz5vqsp5nz99k84zlvs5k7fzeqfa2wjc27h0fm5e59fgfehpa2yqpleepmwq9qxpqysgqextzqshrxx9nvrc4pamayxj9yx7xk536r8kt2ffyzsllfpyppx5h6g0rnq7mqupv4ee32anujupgp8sdrfckr8vd4rv60hrx90y3xkgqkk4dp2",
+  "type": "bitcoin-lightning",
+  "metadata": {
+    "podcast": "Podcasting 2.0",
+    "episode": "QR Code Test",
+    "guid": "917393e3-1b1e-5cef-ace4-edaa54e1f810",
+    "episode_guid": "QR001",
+    "ts": 10,
+    "speed": "1",
+    "action": "boost",
+    "app_name": "Lightning Prism Tester",
+    "value_msat_total": 100000,
+    "url": "https://feeds.podcastindex.org/pc20.xml",
+    "sender_name": "QR Code Test",
+    "sender_id": "test@example.com",
+    "reply_address": "035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8",
+    "message": "Testing Lightning Prism splits via QR code"
+  }
+}
+Getting splits from RSS feed for metadata: {
+  "podcast": "Podcasting 2.0",
+  "episode": "QR Code Test",
+  "guid": "917393e3-1b1e-5cef-ace4-edaa54e1f810",
+  "episode_guid": "QR001",
+  "ts": 10,
+  "speed": "1",
+  "action": "boost",
+  "app_name": "Lightning Prism Tester",
+  "value_msat_total": 100000,
+  "url": "https://feeds.podcastindex.org/pc20.xml",
+  "sender_name": "QR Code Test",
+  "sender_id": "test@example.com",
+  "reply_address": "035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8",
+  "message": "Testing Lightning Prism splits via QR code"
+}
+🧪 Using test recipients with mixed payment types
+🧪 Test recipients: [
+  {
+    address: 'lushnessprecious644398@getalby.com',
+    name: 'Your Alby Wallet',
+    split: 40,
+    type: 'lnaddress'
+  },
+  {
+    address: 'test@getalby.com',
+    name: 'Test Lightning Address',
+    split: 30,
+    type: 'lnaddress'
+  },
+  {
+    address: '03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a',
+    name: 'Podcastindex.org (Node)',
+    split: 20,
+    type: 'node'
+  },
+  {
+    address: '035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8',
+    name: 'Sovereign Feeds (Node)',
+    split: 10,
+    type: 'node'
+  }
+]
+Processing RSS feed splits: [
+  {
+    address: 'lushnessprecious644398@getalby.com',
+    name: 'Your Alby Wallet',
+    split: 40,
+    type: 'lnaddress'
+  },
+  {
+    address: 'test@getalby.com',
+    name: 'Test Lightning Address',
+    split: 30,
+    type: 'lnaddress'
+  },
+  {
+    address: '03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a',
+    name: 'Podcastindex.org (Node)',
+    split: 20,
+    type: 'node'
+  },
+  {
+    address: '035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8',
+    name: 'Sovereign Feeds (Node)',
+    split: 10,
+    type: 'node'
+  }
+]
+Total payment: 100 sats
+Using NWC for payments
+Attempting payments to all 4 recipients using hybrid approach...
+Sending real payments to 4 recipients using nwc...
+Processing payment: 40 sats to lushnessprecious644398@getalby.com
+💡 Using NWC for Lightning address: lushnessprecious644398@getalby.com
+Sending 40 sats to lushnessprecious644398@getalby.com via NWC
+Got invoice from lushnessprecious644398@getalby.com: lnbc400n1p58ylwlpp5h0tmyrcf4qglqxvgqvpr48cvrv4k6y3rvldgmxrzpkpqr664sz2qhp53eqkap6v9kz3mwgj7mgw0ws0scdtew7urzvxwg5u07l45hct6fqscqzpgxqyz5vqsp5g8duxqwl4lg2am47rf05rfj27aag9weppe9jqrt38d6k8evz2u3q9qxpqysgqfcxjr68r0nv3e0g9er86pdw6q44ld4vmq7vx9p45krkgzm67l6pzvpsw8q4kzd0p7qsv7087rd0lzxurklrtc7mx0zdd990g7jev5xcp96kns7
+📤 Sending NWC payment request: {
+  "method": "pay_invoice",
+  "params": {
+    "invoice": "lnbc400n1p58ylwlpp5h0tmyrcf4qglqxvgqvpr48cvrv4k6y3rvldgmxrzpkpqr664sz2qhp53eqkap6v9kz3mwgj7mgw0ws0scdtew7urzvxwg5u07l45hct6fqscqzpgxqyz5vqsp5g8duxqwl4lg2am47rf05rfj27aag9weppe9jqrt38d6k8evz2u3q9qxpqysgqfcxjr68r0nv3e0g9er86pdw6q44ld4vmq7vx9p45krkgzm67l6pzvpsw8q4kzd0p7qsv7087rd0lzxurklrtc7mx0zdd990g7jev5xcp96kns7"
+  },
+  "id": "b2f56506-5bd4-4a31-9b31-d7f90bfc0dc5"
+}
+✅ Payment successful to lushnessprecious644398@getalby.com: 40 sats
+Processing payment: 30 sats to test@getalby.com
+💡 Using NWC for Lightning address: test@getalby.com
+Sending 30 sats to test@getalby.com via NWC
+Webhook received: {
+  amount: 40,
+  boostagram: null,
+  comment: null,
+  created_at: '2025-07-12T15:23:11.457Z',
+  creation_date: 1752333791,
+  currency: 'BTC',
+  custom_records: {},
+  description_hash: '8e416e874c2d851db912f6d0e7ba0f861abcbbdc189867229c7fbf5a5f0bd241',
+  destination_alias: null,
+  destination_pubkey: null,
+  expires_at: '2025-07-13T15:23:11.000Z',
+  expiry: 86400,
+  fee: 0,
+  fiat_currency: 'USD',
+  fiat_in_cents: 5,
+  first_route_hint_alias: null,
+  first_route_hint_pubkey: null,
+  identifier: 'zdeoviiBThdFWgedt9heTBtM',
+  keysend_message: null,
+  memo: null,
+  metadata: { comment: null },
+  payer_email: null,
+  payer_name: null,
+  payer_pubkey: null,
+  payment_hash: 'bbd7b20f09a811f0198803023a9f0c1b2b6d122367da8d98620d8201eb558094',
+  payment_request: 'lnbc400n1p58ylwlpp5h0tmyrcf4qglqxvgqvpr48cvrv4k6y3rvldgmxrzpkpqr664sz2qhp53eqkap6v9kz3mwgj7mgw0ws0scdtew7urzvxwg5u07l45hct6fqscqzpgxqyz5vqsp5g8duxqwl4lg2am47rf05rfj27aag9weppe9jqrt38d6k8evz2u3q9qxpqysgqfcxjr68r0nv3e0g9er86pdw6q44ld4vmq7vx9p45krkgzm67l6pzvpsw8q4kzd0p7qsv7087rd0lzxurklrtc7mx0zdd990g7jev5xcp96kns7',
+  preimage: 'bac51c27fff139ce60d0b350d52dda34fbf9e85784e904fd1ea81fa40fef0388',
+  r_hash_str: 'bbd7b20f09a811f0198803023a9f0c1b2b6d122367da8d98620d8201eb558094',
+  settled: true,
+  settled_at: '2025-07-12T15:23:11.000Z',
+  state: 'SETTLED',
+  type: 'incoming',
+  value: 40
+}
+Processing payment with preimage: bac51c27fff139ce60d0b350d52dda34fbf9e85784e904fd1ea81fa40fef0388
+Got invoice from test@getalby.com: lnbc300n1p58yl0ppp50ya8wns868u30ega9p5p39cdhm5jz3m2gqqe57xy8skfx3zduz8shp56y48m4e00ta98k8ufjc7tgaz9hkvt5fdsns6nght5pfq4lvv4qgscqzzsxqyz5vqsp5xkgsu36uq5795x64a2z9e2fg9a0ayp79rhzxpse5aln25h033v5q9qxpqysgqnatdzs6fvv3n4vt6c7dqzxpc4ww9srqz473srshedjtp4ccv3y9s7zz7zxkjzp800qeqswvwqu9j9amq30hf8l5f7mkm0edwjrarmwcpglewyt
+📤 Sending NWC payment request: {
+  "method": "pay_invoice",
+  "params": {
+    "invoice": "lnbc300n1p58yl0ppp50ya8wns868u30ega9p5p39cdhm5jz3m2gqqe57xy8skfx3zduz8shp56y48m4e00ta98k8ufjc7tgaz9hkvt5fdsns6nght5pfq4lvv4qgscqzzsxqyz5vqsp5xkgsu36uq5795x64a2z9e2fg9a0ayp79rhzxpse5aln25h033v5q9qxpqysgqnatdzs6fvv3n4vt6c7dqzxpc4ww9srqz473srshedjtp4ccv3y9s7zz7zxkjzp800qeqswvwqu9j9amq30hf8l5f7mkm0edwjrarmwcpglewyt"
+  },
+  "id": "101bd700-05ff-4e87-9b33-d811cb203399"
+}
+✅ Payment successful to test@getalby.com: 30 sats
+Processing payment: 20 sats to 03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a
+💡 Attempting keysend to node: 03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a
+🔄 Trying NWC keysend first...
+Sending 20 sats to 03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a via NWC
+Using keysend for node payment to 03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a
+📤 Sending NWC payment request: {
+  "method": "pay_keysend",
+  "params": {
+    "destination": "03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a",
+    "amount": 20000,
+    "tlv_records": [
+      {
+        "type": 5482373484,
+        "value": "11d52952209d57195748fb0a932480e2f02fb978e1bf588277ca9203bbcf8022"
+      }
+    ]
+  },
+  "id": "3beda66d-47e8-4c06-9637-6d6f82c47f65"
+}
+🔍 Sent get_info request to check supported methods
+❌ Payment failed to 03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a: rpc error: code = Unknown desc = invalid vertex length of 0, want 33
+🔄 NWC failed, falling back to Alby API...
+❌ No Alby token available for fallback
+Processing payment: 10 sats to 035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8
+💡 Attempting keysend to node: 035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8
+🔄 Trying NWC keysend first...
+Sending 10 sats to 035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8 via NWC
+Using keysend for node payment to 035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8
+📤 Sending NWC payment request: {
+  "method": "pay_keysend",
+  "params": {
+    "destination": "035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8",
+    "amount": 10000,
+    "tlv_records": [
+      {
+        "type": 5482373484,
+        "value": "2b40410b318e8fac101877e7335dd919f88307b0403fb81c420a0b2233ed3588"
+      }
+    ]
+  },
+  "id": "a45c0ab0-59e0-4130-b954-b17283545a0e"
+}
+🔍 Sent get_info request to check supported methods
+❌ Payment failed to 035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8: rpc error: code = Unknown desc = invalid vertex length of 0, want 33
+🔄 NWC failed, falling back to Alby API...
+❌ No Alby token available for fallback
+Final split results: [
+  {
+    recipient: 'lushnessprecious644398@getalby.com',
+    name: 'Your Alby Wallet',
+    percentage: 40,
+    amount_sats: 40,
+    status: 'paid',
+    preimage: 'bac51c27fff139ce60d0b350d52dda34fbf9e85784e904fd1ea81fa40fef0388',
+    error: undefined,
+    type: 'lnaddress'
+  },
+  {
+    recipient: 'test@getalby.com',
+    name: 'Test Lightning Address',
+    percentage: 30,
+    amount_sats: 30,
+    status: 'paid',
+    preimage: '85f33421f21f7e82f6cc9818cac764dd97cb58910390b1a7ca4fc236e02a6de8',
+    error: undefined,
+    type: 'lnaddress'
+  },
+  {
+    recipient: '03ae9f91a0cb8ff43840e3c322c4c61f019d8c1c3cea15a25cfc425ac605e61a4a',
+    name: 'Podcastindex.org (Node)',
+    percentage: 20,
+    amount_sats: 20,
+    status: 'failed',
+    preimage: undefined,
+    error: 'rpc error: code = Unknown desc = invalid vertex length of 0, want 33',
+    type: 'node'
+  },
+  {
+    recipient: '035ad2c954e264004986da2d9499e1732e5175e1dcef2453c921c6cdcc3536e9d8',
+    name: 'Sovereign Feeds (Node)',
+    percentage: 10,
+    amount_sats: 10,
+    status: 'failed',
+    preimage: undefined,
+    error: 'rpc error: code = Unknown desc = invalid vertex length of 0, want 33',
+    type: 'node'
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "amount": 21,
+  "boostagram": null,
+  "comment": "",
+  "created_at": "2025-01-10T03:25:00.357Z",
+  "creation_date": 1736479500,
+  "currency": "BTC",
+  "custom_records": {},
+  "description_hash": "59f2014d0dd7c86efc99102797ee9e62fbee6f41b17bcbd8724af9b997b5de35",
+  "destination_alias": null,
+  "destination_pubkey": null,
+  "expires_at": "2080-01-21T06:50:00.000Z",
+  "expiry": 1736565900,
+  "fee": 0,
+  "fiat_currency": "USD",
+  "fiat_in_cents": 2,
+  "first_route_hint_alias": null,
+  "first_route_hint_pubkey": null,
+  "identifier": "ZJX1cWb2JyQXBtWCP77LY3jv",
+  "keysend_message": null,
+  "memo": null,
+  "metadata": {
+    "comment": null,
+    "zap_request": {
+      "content": "",
+      "created_at": 1736479500,
+      "id": "3cca51eab96619aa83bf8b89c9b5fcea9a350df4eafb717e28ab8431059fb6ce",
+      "kind": 9734,
+      "pubkey": "23103189356cf7c8bc09bb8b431fc3e71e85582c8f755b9ee160203c9c19e403",
+      "sig": "648abd01c75dae6ee343c7de628a6e11ce16596056c8f41e13c748a3c1c68cd39e28952829381cd451f82c97ede95f83a1b78fec684ea386198ec11c666b55cb",
+      "tags": [
+        [
+          "p",
+          "4660cd71c8a4715b9d23bdb7ff5b33e12508259247b2426423453f8af3b73849"
+        ],
+        ["amount", "21000"],
+        [
+          "relays",
+          "wss://strfry.iris.to/",
+          "wss://relay.damus.io/",
+          "wss://relay.nostr.band/",
+          "wss://relay.snort.social/"
+        ],
+        [
+          "e",
+          "cc566f917b7f7317d11d7801411ca2901a733ec2771d788a537629d3afee613c",
+          "wss://strfry.iris.to/"
+        ],
+        [
+          "lnurl",
+          "https://getalby.com/lnurlp/prism/callback#pc.856cd618-7f34-57ea-9b84-3600f1f65e7f"
+        ]
+      ]
+    },
+    "zap_request_raw": "{\"created_at\":1736479500,\"content\":\"\",\"tags\":[[\"p\",\"4660cd71c8a4715b9d23bdb7ff5b33e12508259247b2426423453f8af3b73849\"],[\"amount\",\"21000\"],[\"relays\",\"wss://strfry.iris.to/\",\"wss://relay.damus.io/\",\"wss://relay.nostr.band/\",\"wss://relay.snort.social/\"],[\"e\",\"cc566f917b7f7317d11d7801411ca2901a733ec2771d788a537629d3afee613c\",\"wss://strfry.iris.to/\"],[\"lnurl\",\"https://getalby.com/lnurlp/prism/callback#pc.856cd618-7f34-57ea-9b84-3600f1f65e7f\"]],\"kind\":9734,\"pubkey\":\"23103189356cf7c8bc09bb8b431fc3e71e85582c8f755b9ee160203c9c19e403\",\"id\":\"3cca51eab96619aa83bf8b89c9b5fcea9a350df4eafb717e28ab8431059fb6ce\",\"sig\":\"648abd01c75dae6ee343c7de628a6e11ce16596056c8f41e13c748a3c1c68cd39e28952829381cd451f82c97ede95f83a1b78fec684ea386198ec11c666b55cb\"}"
+  },
+  "payer_email": null,
+      "payer_name": "User",
+  "payer_pubkey": "23103189356cf7c8bc09bb8b431fc3e71e85582c8f755b9ee160203c9c19e403",
+  "payment_hash": "e6ce9f7921ff215a11c218027e32e0bb16406f02c291387a303b1d715b2503df",
+  "payment_request": "lnbc210n1pncpycvdqqnp4qddd9j25ufjqqjvxmgkefx0pwvh9za0pmnhjg57fy8rvmnp4xm5aspp5um8f77fplus45ywzrqp8uvhqhvtyqmczc2gns73s8vwhzke9q00ssp5u2na4605g85n7fpq8ncd7u3d2a06lywy4ph84h04cy67kaucjlhs9qyysgqcqpcxqyz5vqcgnjfnfqu9spz9sphy8rtfusak8pfsc8vxy3vuyfqawd7n8pdpxnwmh3ctly5z0g8er38lj2urtckfwy4qp25pgxu2ppp3ffvmwycqsqqn0z87",
+  "preimage": "9798774ba0763dc3beb3aaf878493bc0f41f57ba3edb5b5f958f54cf770b83dc",
+  "r_hash_str": "e6ce9f7921ff215a11c218027e32e0bb16406f02c291387a303b1d715b2503df",
+  "settled": true,
+  "settled_at": "2025-01-10T03:25:22.000Z",
+  "state": "SETTLED",
+  "type": "incoming",
+  "value": 21
+}
