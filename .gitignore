@@ -2,3 +2,13 @@ node_modules
 .env
 server/public/*
 public/*
+# local env files, editor swap files, logs and runtime payment data
+.env*
+!.env.example
+*.swp
+*.swo
+*.log
+.DS_Store
+prism-webhook.json
+callbackData.json
+tlv.json
